@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security - Servicios de Hacking Ético</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo" onclick="scrollToSection('hero')">
+                    <div class="logo-icon"><img src="C:\Users\emilc\Desktop\logos\4x\Recurso 1@4x.png" width="25%"></div>
+                    <!-- <span class="logo-text">Cyber Security</span> -->
+                </div>
+                
+                <nav class="nav-desktop">
+                    <a href="#hero" onclick="scrollToSection('hero')">Inicio</a>
+                    <a href="#services" onclick="scrollToSection('services')">Servicios</a>
+                    <a href="#about" onclick="scrollToSection('about')">Nosotros</a>
+                    <a href="#contact" onclick="scrollToSection('contact')">Contacto</a>
+                </nav>
+
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <nav class="nav-mobile">
+                <a href="#hero" onclick="scrollToSection('hero')">Inicio</a>
+                <a href="#services" onclick="scrollToSection('services')">Servicios</a>
+                <a href="#about" onclick="scrollToSection('about')">Nosotros</a>
+                <a href="#contact" onclick="scrollToSection('contact')">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="matrix-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-icons">
+                    <div class="icon-pulse">🔒</div>
+                    <!-- <div class="icon-pulse">🔒</div> -->
+                     <!-- <div class="icon-pulse">👁️</div> -->
+                      <!-- <div class="icon-pulse">⚡</div> -->
+                </div>
+                
+                <h1 class="hero-title"><img src="C:\Users\emilc\Desktop\logos\4x\4x\Recurso 2@4x.png" width="50%" alt=""></h1>
+                
+                <div class="terminal-text">
+                    <span class="prompt">&gt; </span>
+                    <span id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+
+                <p class="hero-description">
+                    Protege tu infraestructura digital con nuestros servicios de seguridad informática de élite. 
+                    Especialistas en penetration testing, auditorías y defensa cibernética.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('services')">
+                        Explorar Servicios
+                    </button>
+                    <button class="btn-secondary" onclick="scrollToSection('contact')">
+                        Contactar Ahora
+                    </button>
+                </div>
+
+                <div class="scroll-indicator" onclick="scrollToSection('services')">
+                    <div class="chevron-down">⌄</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-description">
+                    Soluciones integrales de ciberseguridad diseñadas por expertos para proteger tu activo digital más valioso
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Auditoría de Seguridad Informática</h3>
+                    <p>Evaluación completa de tu infraestructura para identificar vulnerabilidades y fortalecer tu defensa digital.</p>
+                    <ul class="service-features">
+                        <li>Análisis de vulnerabilidades</li>
+                        <li>Reporte detallado</li>
+                        <li>Plan de mitigación</li>
+                    </ul>
+                    <button class="service-btn">Más Información</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💾</div>
+                    <h3>Recuperación y Protección de Datos</h3>
+                    <p>Servicios especializados en recuperación de información crítica y implementación de sistemas de backup seguros.</p>
+                    <ul class="service-features">
+                        <li>Recuperación de datos</li>
+                        <li>Backup automático</li>
+                        <li>Encriptación avanzada</li>
+                    </ul>
+                    <button class="service-btn">Más Información</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>Capacitación en Ciberseguridad</h3>
+                    <p>Programas de formación integral para tu equipo, desde conceptos básicos hasta técnicas avanzadas de defensa.</p>
+                    <ul class="service-features">
+                        <li>Cursos personalizados</li>
+                        <li>Certificaciones</li>
+                        <li>Training hands-on</li>
+                    </ul>
+                    <button class="service-btn">Más Información</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>Análisis Forense</h3>
+                    <p>Investigación digital profesional para identificar brechas de seguridad y recopilar evidencia digital.</p>
+                    <ul class="service-features">
+                        <li>Investigación digital</li>
+                        <li>Análisis de malware</li>
+                        <li>Cadena de custodia</li>
+                    </ul>
+                    <button class="service-btn">Más Información</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💳</div>
+                    <h3>Prevención Contra Carding</h3>
+                    <p>Protección especializada contra fraudes con tarjetas de crédito y transacciones financieras digitales.</p>
+                    <ul class="service-features">
+                        <li>Detección de fraudes</li>
+                        <li>Monitoreo 24/7</li>
+                        <li>Sistemas anti-carding</li>
+                    </ul>
+                    <button class="service-btn">Más Información</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Pruebas de Pentesting</h3>
+                    <p>Simulación de ataques reales para evaluar la resistencia de tus sistemas ante amenazas cibernéticas.</p>
+                    <ul class="service-features">
+                        <li>Ethical hacking</li>
+                        <li>Red team testing</li>
+                        <li>Reporte ejecutivo</li>
+                    </ul>
+                    <button class="service-btn">Más Información</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Pruebas contra Ataques DOS</h3>
+                    <p>Evaluación de resistencia ante ataques de denegación de servicio y optimización de recursos.</p>
+                    <ul class="service-features">
+                        <li>Stress testing</li>
+                        <li>Load balancing</li>
+                        <li>Optimización de performance</li>
+                    </ul>
+                    <button class="service-btn">Más Información</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚠️</div>
+                    <h3>Pruebas contra Ataques DDOS</h3>
+                    <p>Simulación de ataques distribuidos masivos para fortalecer tu infraestructura contra amenazas coordinadas.</p>
+                    <ul class="service-features">
+                        <li>Simulación DDoS</li>
+                        <li>Mitigation testing</li>
+                        <li>CDN optimization</li>
+                    </ul>
+                    <button class="service-btn">Más Información</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Expertos en Seguridad Digital</h2>
+                    <p class="about-description">
+                        Somos un equipo de profesionales especializados en ciberseguridad con más de 18 años de experiencia 
+                        protegiendo organizaciones contra las amenazas digitales más sofisticadas del mundo.
+                    </p>
+                    <p class="about-subdescription">
+                        Nuestro enfoque combina técnicas de hacking ético, análisis forense avanzado y las mejores prácticas 
+                        de la industria para ofrecerte una protección integral y confiable.
+                    </p>
+                    <div class="certifications">
+                        <span class="cert-badge">CEH Certified</span>
+                        <span class="cert-badge">CISSP</span>
+                        <span class="cert-badge">OSCP</span>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-value">500+</div>
+                        <div class="stat-label">Clientes Protegidos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-value">18+</div>
+                        <div class="stat-label">Años de Experiencia</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🕐</div>
+                        <div class="stat-value">24/7</div>
+                        <div class="stat-label">Monitoreo Continuo</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🌐</div>
+                        <div class="stat-value">99.9%</div>
+                        <div class="stat-label">Uptime Garantizado</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonials">
+                <h3 class="testimonials-title">Testimonios de Clientes</h3>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p>"Su auditoría de seguridad identificó vulnerabilidades críticas que podrían haber comprometido toda nuestra operación. Profesionalismo excepcional."</p>
+                        <div class="testimonial-author">
+                            <div class="author-name">Carlos Martinez</div>
+                            <div class="author-role">CTO, TechCorp</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"El pentesting reveló fallas que nuestro equipo interno no había detectado. Su metodología es rigurosa y sus reportes muy detallados."</p>
+                        <div class="testimonial-author">
+                            <div class="author-name">Ana Rodriguez</div>
+                            <div class="author-role">CISO, FinanceSecure</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Gracias a su capacitación, nuestro equipo ahora maneja incidentes de seguridad con confianza. Inversión que definitivamente valió la pena."</p>
+                        <div class="testimonial-author">
+                            <div class="author-name">Miguel Santos</div>
+                            <div class="author-role">Director IT, DataFlow</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contacta con Nosotros</h2>
+                <p class="section-description">
+                    ¿Necesitas proteger tu organización? Nuestros expertos están listos para evaluar tus necesidades de seguridad.
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>cybersec_522@gmail.com</p>
+                            <p>emergency@cybersec.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h3>Teléfono</h3>
+                            <p>+57 317 623 4304</p>
+                            <p>24/7 Línea de Emergencia</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Ubicación</h3>
+                            <p>Bogotá Colombia</p>
+                            <p>Servicios globales disponibles</p>
+                        </div>
+                    </div>
+
+                    <div class="emergency-box">
+                        <p class="emergency-title">🚨 Emergencias 24/7</p>
+                        <p class="emergency-text">Respuesta inmediata ante incidentes críticos</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre Completo</label>
+                                <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="company">Empresa</label>
+                                <input type="text" id="company" name="company" placeholder="Tu empresa">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Servicio de Interés</label>
+                                <select id="service" name="service">
+                                    <option value="">Selecciona un servicio</option>
+                                    <option value="auditoria">Auditoría de Seguridad</option>
+                                    <option value="datos">Recuperación de Datos</option>
+                                    <option value="capacitacion">Capacitación</option>
+                                    <option value="forense">Análisis Forense</option>
+                                    <option value="carding">Prevención Carding</option>
+                                    <option value="pentesting">Pentesting</option>
+                                    <option value="dos">Pruebas DOS</option>
+                                    <option value="ddos">Pruebas DDOS</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Describe tus necesidades de seguridad..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span>📤</span>
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon"><img src="C:\Users\emilc\Desktop\logos\4x\Recurso 3@4x.png" width="90%"></div>
+                        <!-- <span class="logo-text">Cyber Security</span> -->
+                        
+                    </div>
+                    <p class="footer-description">
+                        Protegiendo el futuro digital de tu organización con soluciones de ciberseguridad de vanguardia.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💻</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services" onclick="scrollToSection('services')">Auditoría de Seguridad</a></li>
+                        <li><a href="#services" onclick="scrollToSection('services')">Recuperación de Datos</a></li>
+                        <li><a href="#services" onclick="scrollToSection('services')">Capacitación</a></li>
+                        <li><a href="#services" onclick="scrollToSection('services')">Análisis Forense</a></li>
+                        <li><a href="#services" onclick="scrollToSection('services')">Pentesting</a></li>
+                        <li><a href="#services" onclick="scrollToSection('services')">Prevención DDoS</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero" onclick="scrollToSection('hero')">Inicio</a></li>
+                        <li><a href="#services" onclick="scrollToSection('services')">Servicios</a></li>
+                        <li><a href="#about" onclick="scrollToSection('about')">Nosotros</a></li>
+                        <li><a href="#contact" onclick="scrollToSection('contact')">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contacto Directo</h4>
+                    <div class="contact-links">
+                        <a href="mailto:cybersec_522@gmail.com" class="contact-link">
+                            <span>📧</span>
+                            cybersec_522@gmail.com
+                        </a>
+                        <a href="tel:+573176234304" class="contact-link">
+                            <span>📞</span>
+                            +57 317 623 4304
+                        </a>
+                        <div class="contact-link">
+                            <span>📍</span>
+                            Bogotá, Colombia
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Cyber Security. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                    <a href="#">Certificaciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
